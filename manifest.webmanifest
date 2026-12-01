@@ -1,0 +1,12 @@
+{
+  "name": "SchechterHub for students",
+  "short_name": "Schechter Students",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {"src": "icons/app-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "icons/app-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
